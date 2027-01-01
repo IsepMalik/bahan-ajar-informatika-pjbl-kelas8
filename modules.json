@@ -160,5 +160,23 @@
     ],
     "htmlUrl": "html/9. INF8_PjBL_Blockly_Games_Puzzle_Maze.html",
     "epubUrl": "epub/9. INF8_PjBL_Blockly_Games_Puzzle_Maze.epub"
+  },
+  {
+    "id": "inf8-bab3-sub-d",
+    "title": "Eksplorasi Blockly Games Music",
+    "chapter": "Bab 3 • Subbab D",
+    "project": "Komposisi Melodi Kanon Digital (≥ 2 Fungsi + 2 Jalur Start Paralel)",
+    "desc": "Mempelajari eksplorasi Blockly Games Music (play note, rest, set instrument, Function modular, dan eksekusi paralel dua suara lagu kanon), simulasi gelombang bunyi dan alur paralel, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VIII Edisi Revisi 2024.",
+    "status": "Aktif",
+    "color": "orange",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/10. INF8_PjBL_Blockly_Games_Music.html",
+    "epubUrl": "epub/10. INF8_PjBL_Blockly_Games_Music.epub"
   }
 ]
