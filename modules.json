@@ -88,5 +88,23 @@
     ],
     "htmlUrl": "html/5. INF8_PjBL_Himpunan_dan_Sistem_Bilangan.html",
     "epubUrl": "epub/5. INF8_PjBL_Himpunan_dan_Sistem_Bilangan.epub"
+  },
+  {
+    "id": "inf8-bab2-sub-c",
+    "title": "Struktur Data",
+    "chapter": "Bab 2 • Subbab C",
+    "project": "Simulator Kartu Stack & Queue",
+    "desc": "Memahami Tumpukan (Stack/LIFO), Antrean (Queue/FIFO), Array berindeks, serta operasi Push, Pop, Peek, Enqueue, dan Dequeue.",
+    "status": "published",
+    "color": "brown",
+    "features": [
+      "Podcast Audio",
+      "Komik 4 Panel",
+      "Grafik Data",
+      "2 Simulasi Interaktif",
+      "14 Soal & Piagam"
+    ],
+    "htmlUrl": "6. INF8_PjBL_Struktur_Data.html",
+    "epubUrl": "6. INF8_PjBL_Struktur_Data.epub"
   }
 ]
