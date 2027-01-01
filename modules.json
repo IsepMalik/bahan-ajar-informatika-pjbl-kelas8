@@ -232,5 +232,23 @@
     ],
     "htmlUrl": "html/13. INF8_PjBL_Jejak_Digital.html",
     "epubUrl": "epub/13. INF8_PjBL_Jejak_Digital.epub"
+  },
+  {
+    "id": "inf8-bab4-sub-b",
+    "title": "Media Sosial",
+    "chapter": "Bab 4 • Subbab B",
+    "project": "Panduan & Poster Kampanye Bermedsos Sehat (Anti-Hoaks & Etika Digital)",
+    "desc": "Mempelajari dampak positif dan negatif media sosial, pencegahan hoaks dan cyberbullying, 2 jurus cek fakta, etika berkomentar sopan, serta manajemen waktu layar dalam proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VIII Edisi Revisi 2024.",
+    "status": "Aktif",
+    "color": "blue",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/14. INF8_PjBL_Media_Sosial.html",
+    "epubUrl": "epub/14. INF8_PjBL_Media_Sosial.epub"
   }
 ]
