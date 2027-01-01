@@ -412,5 +412,23 @@
     ],
     "htmlUrl": "html/23. INF8_PjBL_Perangkat_Lunak_Aplikasi_dan_Fitur_Aplikasi.html",
     "epubUrl": "epub/23. INF8_PjBL_Perangkat_Lunak_Aplikasi_dan_Fitur_Aplikasi.epub"
+  },
+  {
+    "id": "inf8-bab5-sub-h",
+    "title": "Pembuatan Laporan dengan Aplikasi Pengolah Kata",
+    "chapter": "Bab 5 • Subbab H",
+    "project": "Template & Laporan Kegiatan Resmi Berbasis Pengolah Kata",
+    "desc": "Mempelajari pembuatan laporan resmi menggunakan aplikasi pengolah kata: struktur standar laporan, Page Setup A4, Styles (Heading 1/2), Daftar Isi Otomatis, Section Break (Next Page) untuk penomoran halaman berbeda, Header/Footer, tabel & grafik, serta ekspor PDF dalam proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VIII Edisi Revisi 2024.",
+    "status": "Aktif",
+    "color": "brown",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/24. INF8_PjBL_Pembuatan_Laporan_Pengolah_Kata.html",
+    "epubUrl": "epub/24. INF8_PjBL_Pembuatan_Laporan_Pengolah_Kata.epub"
   }
 ]
