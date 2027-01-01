@@ -286,5 +286,23 @@
     ],
     "htmlUrl": "html/16. INF8_PjBL_Cyberbullying.html",
     "epubUrl": "epub/16. INF8_PjBL_Cyberbullying.epub"
+  },
+  {
+    "id": "inf8-bab5-sub-a",
+    "title": "Komponen Sistem Komputer",
+    "chapter": "Bab 5 • Subbab A",
+    "project": "Poster Peta Arsitektur Sistem Komputer (IPOS, CPU & Hierarki Memori)",
+    "desc": "Mempelajari 3 komponen utama sistem komputer (Hardware, Software, Brainware), fungsi ALU, CU, dan Register pada CPU, serta perbandingan RAM (volatile) vs SSD/HDD (non-volatile) dalam proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VIII Edisi Revisi 2024.",
+    "status": "Aktif",
+    "color": "pink",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/17. INF8_PjBL_Komponen_Sistem_Komputer.html",
+    "epubUrl": "epub/17. INF8_PjBL_Komponen_Sistem_Komputer.epub"
   }
 ]
