@@ -358,5 +358,23 @@
     ],
     "htmlUrl": "html/20. INF8_PjBL_Jaringan_Komputer.html",
     "epubUrl": "epub/20. INF8_PjBL_Jaringan_Komputer.epub"
+  },
+  {
+    "id": "inf8-bab5-sub-e",
+    "title": "Komunikasi Data pada Ponsel",
+    "chapter": "Bab 5 • Subbab E",
+    "project": "Peta Sel BTS Heksagonal & Matriks Panduan Koneksi Nirkabel Ponsel",
+    "desc": "Mempelajari konsep sel heksagonal, menara BTS (Base Transceiver Station), proses handover saat bergerak, evolusi jaringan 2G–5G, serta perbandingan Bluetooth, Wi-Fi, dan data seluler dalam proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VIII Edisi Revisi 2024.",
+    "status": "Aktif",
+    "color": "purple",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/21. INF8_PjBL_Komunikasi_Data_pada_Ponsel.html",
+    "epubUrl": "epub/21. INF8_PjBL_Komunikasi_Data_pada_Ponsel.epub"
   }
 ]
