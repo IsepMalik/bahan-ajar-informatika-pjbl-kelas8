@@ -430,5 +430,23 @@
     ],
     "htmlUrl": "html/24. INF8_PjBL_Pembuatan_Laporan_Pengolah_Kata.html",
     "epubUrl": "epub/24. INF8_PjBL_Pembuatan_Laporan_Pengolah_Kata.epub"
+  },
+  {
+    "id": "inf8-bab5-sub-i",
+    "title": "Merangkum Narasi dari Konten Digital",
+    "chapter": "Bab 5 • Subbab I",
+    "project": "Kartu Rangkuman & Peta Narasi Konten Digital",
+    "desc": "Mempelajari cara merangkum narasi dari artikel, video, podcast, dan infografis dengan kerangka 5W+1H, Metode 3R (Read, Reduce, Rewrite), teknik parafrasa bebas plagiarisme, rasio ringkas 20–30%, serta pencantuman sitasi sumber asli dalam proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VIII Edisi Revisi 2024.",
+    "status": "Aktif",
+    "color": "emerald",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/25. INF8_PjBL_Merangkum_Narasi_Konten_Digital.html",
+    "epubUrl": "epub/25. INF8_PjBL_Merangkum_Narasi_Konten_Digital.epub"
   }
 ]
