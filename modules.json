@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "inf8-bab1-sub-c",
+    "title": "Pencarian Data",
+    "chapter": "Bab 1 • Subbab C",
+    "project": "Sistem Pencarian Nilai & Inventaris Mini (1 Lembar Kerja)",
+    "desc": "Mempelajari pencarian data otomatis pada pengolah lembar kerja menggunakan fungsi Lookup (VLOOKUP, HLOOKUP) dan Reference (MATCH, INDEX, CHOOSE), penanganan error IFERROR, simulasi pencarian interaktif, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VIII Edisi Revisi 2024.",
+    "status": "Aktif",
+    "color": "emerald",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/1. INF8_PjBL_Pencarian_Data.html",
+    "epubUrl": "epub/1. INF8_PjBL_Pencarian_Data.epub"
+  }
+]
