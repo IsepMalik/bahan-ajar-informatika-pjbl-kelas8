@@ -1,8 +1,8 @@
 [
   {
-    "id": "inf8-bab1-sub-a",
+    "id": "inf8-bab1-sub-c",
     "title": "Pencarian Data",
-    "chapter": "Bab 1 • Subbab A",
+    "chapter": "Bab 1 • Subbab C",
     "project": "Sistem Pencarian Nilai & Inventaris Mini (1 Lembar Kerja)",
     "desc": "Mempelajari pencarian data otomatis pada pengolah lembar kerja menggunakan fungsi Lookup (VLOOKUP, HLOOKUP) dan Reference (MATCH, INDEX, CHOOSE), penanganan error IFERROR, simulasi pencarian interaktif, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VIII Edisi Revisi 2024.",
     "status": "Aktif",
@@ -16,5 +16,23 @@
     ],
     "htmlUrl": "html/1. INF8_PjBL_Pencarian_Data.html",
     "epubUrl": "epub/1. INF8_PjBL_Pencarian_Data.epub"
+  },
+  {
+    "id": "inf8-bab1-sub-b",
+    "title": "Visualisasi Data",
+    "chapter": "Bab 1 • Subbab B",
+    "project": "Dasbor Visualisasi Data Sekolah (1 Sheet dengan 3 Jenis Grafik + Insight)",
+    "desc": "Mempelajari cara menyajikan data tabel menjadi grafik informatif (Column, Bar, Line, Pie, Area Chart), prinsip grafik jujur (sumbu Y mulai dari 0), simulasi pengurutan data, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VIII Edisi Revisi 2024.",
+    "status": "Aktif",
+    "color": "blue",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/2. INF8_PjBL_Visualisasi_Data.html",
+    "epubUrl": "epub/2. INF8_PjBL_Visualisasi_Data.epub"
   }
 ]
