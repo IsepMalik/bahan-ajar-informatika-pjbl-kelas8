@@ -196,5 +196,23 @@
     ],
     "htmlUrl": "html/11. INF8_PjBL_Pemrograman_Prosedural.html",
     "epubUrl": "epub/11. INF8_PjBL_Pemrograman_Prosedural.epub"
+  },
+  {
+    "id": "inf8-bab3-sub-f",
+    "title": "Pengenalan Robot Ozobot",
+    "chapter": "Bab 3 • Subbab F",
+    "project": "Peta Lintasan Pintar Ozobot (Garis ±5 mm + Kalibrasi + ≥ 4 Color Codes)",
+    "desc": "Mempelajari pengenalan Robot Ozobot (sensor optik line follower, pemrograman unplugged Color Codes spidol, pengantar OzoBlockly, serta kalibrasi jalur), simulasi sensor dan logika warna, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VIII Edisi Revisi 2024.",
+    "status": "Aktif",
+    "color": "brown",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/12. INF8_PjBL_Pengenalan_Robot_Ozobot.html",
+    "epubUrl": "epub/12. INF8_PjBL_Pengenalan_Robot_Ozobot.epub"
   }
 ]
