@@ -93,18 +93,18 @@
     "id": "inf8-bab2-sub-c",
     "title": "Struktur Data",
     "chapter": "Bab 2 • Subbab C",
-    "project": "Simulator Kartu Stack & Queue",
-    "desc": "Memahami Tumpukan (Stack/LIFO), Antrean (Queue/FIFO), Array berindeks, serta operasi Push, Pop, Peek, Enqueue, dan Dequeue.",
-    "status": "published",
+    "project": "Paket Kartu Dek & Papan Jalur Simulator Stack & Queue (1 Set + Panduan)",
+    "desc": "Mempelajari konsep Struktur Data dalam Berpikir Komputasional (Tumpukan/Stack LIFO, Antrean/Queue FIFO, Array berindeks), operasi Push, Pop, Peek, Enqueue, dan Dequeue, simulasi interaktif, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VIII Edisi Revisi 2024.",
+    "status": "Aktif",
     "color": "brown",
     "features": [
-      "Podcast Audio",
-      "Komik 4 Panel",
-      "Grafik Data",
-      "2 Simulasi Interaktif",
-      "14 Soal & Piagam"
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
     ],
-    "htmlUrl": "6. INF8_PjBL_Struktur_Data.html",
-    "epubUrl": "6. INF8_PjBL_Struktur_Data.epub"
+    "htmlUrl": "html/6. INF8_PjBL_Struktur_Data.html",
+    "epubUrl": "epub/6. INF8_PjBL_Struktur_Data.epub"
   }
 ]
