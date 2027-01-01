@@ -268,5 +268,23 @@
     ],
     "htmlUrl": "html/15. INF8_PjBL_Etika_Bermedia_Digital.html",
     "epubUrl": "epub/15. INF8_PjBL_Etika_Bermedia_Digital.epub"
+  },
+  {
+    "id": "inf8-bab4-sub-d",
+    "title": "Cyberbullying",
+    "chapter": "Bab 4 • Subbab D",
+    "project": "Poster Kampanye & Protokol Tanggap Darurat Anti-Cyberbullying (SBLC)",
+    "desc": "Mempelajari pengertian dan bentuk-bentuk cyberbullying, perbedaan bystander vs upstander, serta 4 langkah protokol tanggap darurat SBLC (Simpan bukti, Blokir/Lapor, Lindungi korban, Ceritakan) dalam proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VIII Edisi Revisi 2024.",
+    "status": "Aktif",
+    "color": "orange",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/16. INF8_PjBL_Cyberbullying.html",
+    "epubUrl": "epub/16. INF8_PjBL_Cyberbullying.epub"
   }
 ]
