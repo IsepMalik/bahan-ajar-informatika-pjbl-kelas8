@@ -52,5 +52,23 @@
     ],
     "htmlUrl": "html/3. INF8_PjBL_Peringkasan_Data.html",
     "epubUrl": "epub/3. INF8_PjBL_Peringkasan_Data.epub"
+  },
+  {
+    "id": "inf8-bab2-sub-a",
+    "title": "Fungsi",
+    "chapter": "Bab 2 • Subbab A",
+    "project": "Kartu & Diagram Desain Mesin Fungsi Modular (1 Halaman, 2 Fungsi + 1 Komposisi)",
+    "desc": "Mempelajari konsep Fungsi dalam Berpikir Komputasional (Input–Proses–Output, domain–range, komposisi fungsi, modularitas/reusability), simulasi logika, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VIII Edisi Revisi 2024.",
+    "status": "Aktif",
+    "color": "orange",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/4. INF8_PjBL_Fungsi.html",
+    "epubUrl": "epub/4. INF8_PjBL_Fungsi.epub"
   }
 ]
