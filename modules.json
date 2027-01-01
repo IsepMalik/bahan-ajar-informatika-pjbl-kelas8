@@ -106,5 +106,23 @@
     ],
     "htmlUrl": "html/6. INF8_PjBL_Struktur_Data.html",
     "epubUrl": "epub/6. INF8_PjBL_Struktur_Data.epub"
+  },
+  {
+    "id": "inf8-bab3-sub-a",
+    "title": "Literasi Numerasi",
+    "chapter": "Bab 3 • Subbab A",
+    "project": "Kartu Audit Data & Infografis Numerasi Jujur (1 Lembar Perbandingan + Hitung Balik)",
+    "desc": "Mempelajari cara membaca angka, persentase, rasio, dan grafik secara kritis (konteks sampel n, rata-rata vs median, sumbu Y mulai dari 0), simulasi pengurutan dan audit data, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VIII Edisi Revisi 2024.",
+    "status": "Aktif",
+    "color": "emerald",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/7. INF8_PjBL_Literasi_Numerasi.html",
+    "epubUrl": "epub/7. INF8_PjBL_Literasi_Numerasi.epub"
   }
 ]
