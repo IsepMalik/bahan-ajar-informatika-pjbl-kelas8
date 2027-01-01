@@ -304,5 +304,23 @@
     ],
     "htmlUrl": "html/17. INF8_PjBL_Komponen_Sistem_Komputer.html",
     "epubUrl": "epub/17. INF8_PjBL_Komponen_Sistem_Komputer.epub"
+  },
+  {
+    "id": "inf8-bab5-sub-b",
+    "title": "Pengalamatan Memori",
+    "chapter": "Bab 5 • Subbab B",
+    "project": "Papan Peta Loker Memori 16-Sel (0x00–0x0F & Konversi Biner-Hex)",
+    "desc": "Mempelajari analogi loker memori (1 sel = 1 byte = 8 bit), efisiensi sistem heksadesimal (basis 16: 0–9 dan A–F), konversi cepat 4 bit biner = 1 digit heksadesimal, serta awalan 0x dalam proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VIII Edisi Revisi 2024.",
+    "status": "Aktif",
+    "color": "brown",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/18. INF8_PjBL_Pengalamatan_Memori.html",
+    "epubUrl": "epub/18. INF8_PjBL_Pengalamatan_Memori.epub"
   }
 ]
