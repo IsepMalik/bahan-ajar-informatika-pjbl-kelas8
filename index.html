@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal Bahan Ajar Digital Informatika Kelas VIII (PjBL) • SMPN 3 Bandung</title>
+  <meta name="description" content="Portal bahan ajar digital interaktif Informatika Kelas VIII berbasis Project-Based Learning (PjBL) 6 sintaks SMP Negeri 3 Bandung." />
+  <style>
+    :root {
+      --primary: #ea580c;
+      --primary-dark: #c2410c;
+      --primary-light: #ffedd5;
+      --accent: #f59e0b;
+      --bg: #fff7ed;
+      --surface: #ffffff;
+      --text: #431407;
+      --muted: #64748b;
+      --border: #fed7aa;
+      --shadow: 0 10px 30px -12px rgba(194, 65, 12, 0.18);
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: radial-gradient(circle at top right, #ffedd5 0%, #fff7ed 38%, #fffbeb 100%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Header / Hero */
+    .hero {
+      background: linear-gradient(135deg, #7c2d12 0%, #c2410c 52%, #ea580c 100%);
+      color: #fff;
+      padding: 2.25rem 1.25rem 3.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before, .hero::after {
+      content: "";
+      position: absolute;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      pointer-events: none;
+    }
+    .hero::before { width: 320px; height: 320px; top: -120px; right: -80px; }
+    .hero::after { width: 210px; height: 210px; bottom: -90px; left: -60px; }
+
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .brand-bar {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.4rem;
+    }
+    .logo-wrap {
+      width: 54px;
+      height: 54px;
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.96);
+      padding: 5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+    }
+    .logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .school-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+    }
+    .school-meta strong {
+      font-size: 1rem;
+      letter-spacing: 0.02em;
+    }
+    .school-meta span {
+      font-size: 0.85rem;
+      color: #fed7aa;
+    }
+    .badge-pill {
+      margin-left: auto;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      color: #fff;
+      padding: 0.38rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      backdrop-filter: blur(6px);
+    }
+
+    .hero h1 {
+      margin: 0 0 0.65rem;
+      font-size: clamp(1.7rem, 3.4vw, 2.55rem);
+      line-height: 1.2;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .hero p {
+      margin: 0;
+      max-width: 720px;
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #ffedd5;
+    }
+
+    /* Stats Strip */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 0.9rem;
+      margin-top: -2rem;
+      padding: 0 1.25rem;
+      position: relative;
+      z-index: 2;
+    }
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1rem 1.15rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+    .stat-card .val {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+    }
+    .stat-card .lbl {
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    /* Controls */
+    .controls-wrap {
+      padding: 1.75rem 1.25rem 0.5rem;
+    }
+    .controls-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.15rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+    .search-row {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .search-box {
+      flex: 1 1 260px;
+      position: relative;
+    }
+    .search-box svg {
+      position: absolute;
+      left: 0.85rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--primary);
+      pointer-events: none;
+    }
+    .search-box input {
+      width: 100%;
+      padding: 0.7rem 0.95rem 0.7rem 2.5rem;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      font-size: 0.95rem;
+      color: var(--text);
+      background: #fff7ed;
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .search-box input:focus {
+      border-color: var(--primary);
+      background: #fff;
+      box-shadow: 0 0 0 4px rgba(234, 88, 12, 0.16);
+    }
+    .status-select {
+      padding: 0.7rem 0.95rem;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text);
+      background: #fff7ed;
+      cursor: pointer;
+    }
+    .chip-row {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .chip {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: #9a3412;
+      padding: 0.42rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .chip:hover {
+      background: var(--primary-light);
+      border-color: var(--accent);
+    }
+    .chip.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+      box-shadow: 0 4px 12px rgba(234, 88, 12, 0.28);
+    }
+
+    /* Module Grid */
+    main {
+      flex: 1;
+      padding: 1.4rem 1.25rem 3rem;
+    }
+    .modules-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 1.15rem;
+    }
+
+    .mod-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 5px solid var(--c-main, #ea580c);
+      border-radius: var(--radius);
+      padding: 1.2rem;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 0.72rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .mod-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 34px -14px rgba(194, 65, 12, 0.24);
+    }
+    .mod-card[data-color="orange"]  { --c-main: #ea580c; --c-soft: #fff7ed; --c-text: #c2410c; }
+    .mod-card[data-color="purple"]  { --c-main: #7c3aed; --c-soft: #f5f3ff; --c-text: #5b21b6; }
+    .mod-card[data-color="blue"]    { --c-main: #2563eb; --c-soft: #eff6ff; --c-text: #1e40af; }
+    .mod-card[data-color="emerald"] { --c-main: #059669; --c-soft: #ecfdf5; --c-text: #065f46; }
+    .mod-card[data-color="pink"]    { --c-main: #db2777; --c-soft: #fdf2f8; --c-text: #9d174d; }
+    .mod-card[data-color="brown"]   { --c-main: #92400e; --c-soft: #fef3c7; --c-text: #78350f; }
+
+    .mod-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .mod-chap {
+      background: var(--c-soft, #fff7ed);
+      color: var(--c-text, #c2410c);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.28rem 0.68rem;
+      border-radius: 999px;
+    }
+    .mod-status {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.24rem 0.6rem;
+      border-radius: 999px;
+    }
+    .mod-status.aktif {
+      background: #dcfce7;
+      color: #166534;
+    }
+    .mod-status.segera {
+      background: #f1f5f9;
+      color: #475569;
+    }
+
+    .mod-title {
+      margin: 0;
+      font-size: 1.08rem;
+      line-height: 1.35;
+      color: #0f172a;
+      font-weight: 800;
+    }
+    .mod-project {
+      font-size: 0.82rem;
+      color: var(--c-text, #c2410c);
+      background: var(--c-soft, #fff7ed);
+      padding: 0.45rem 0.65rem;
+      border-radius: 10px;
+      line-height: 1.4;
+      font-weight: 600;
+    }
+    .mod-desc {
+      margin: 0;
+      font-size: 0.88rem;
+      line-height: 1.55;
+      color: #475569;
+      flex: 1;
+    }
+    .feat-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.38rem;
+    }
+    .feat-tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 8px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      color: #334155;
+    }
+
+    .btn-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.55rem;
+      margin-top: 0.25rem;
+    }
+    .btn {
+      text-decoration: none;
+      text-align: center;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 0.62rem 0.7rem;
+      border-radius: 11px;
+      transition: all 0.18s ease;
+      border: 1.5px solid transparent;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.3rem;
+    }
+    .btn-primary {
+      background: var(--c-main, #ea580c);
+      color: #fff;
+    }
+    .btn-primary:hover { filter: brightness(0.92); }
+    .btn-outline {
+      background: #fff;
+      color: var(--c-text, #c2410c);
+      border-color: var(--c-main, #ea580c);
+    }
+    .btn-outline:hover { background: var(--c-soft, #fff7ed); }
+    .btn.disabled {
+      pointer-events: none;
+      opacity: 0.52;
+      background: #e2e8f0;
+      color: #475569;
+      border-color: #cbd5e1;
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      background: var(--surface);
+      border: 1.5px dashed var(--border);
+      border-radius: var(--radius);
+      padding: 2.5rem 1.25rem;
+      color: var(--muted);
+    }
+
+    footer {
+      background: #431407;
+      color: #fed7aa;
+      text-align: center;
+      padding: 1.35rem 1.25rem;
+      font-size: 0.84rem;
+      line-height: 1.6;
+    }
+    footer strong { color: #fff; }
+
+    @media (max-width: 600px) {
+      .badge-pill { margin-left: 0; }
+      .btn-row { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="brand-bar">
+        <div class="logo-wrap">
+          <img src="assets/logosmpn3.png" alt="Logo SMP Negeri 3 Bandung" />
+        </div>
+        <div class="school-meta">
+          <strong>SMP Negeri 3 Bandung</strong>
+          <span>Bahan Ajar Digital • Kelas VIII (8-1 s.d. 8-9)</span>
+        </div>
+        <span class="badge-pill">PjBL 6 Sintaks • Edisi Revisi 2024</span>
+      </div>
+      <h1>Portal Informatika Kelas VIII</h1>
+      <p>Kumpulan modul digital interaktif (HTML &amp; ePUB 3) berbasis <strong>Project-Based Learning (PjBL)</strong> lengkap dengan simulasi, blok kode, audio podcast pengantar, komik edukasi, kuis bervariasi, serta piagam penghargaan <code>VERIFIED</code>.</p>
+    </div>
+  </header>
+
+  <section class="container stats-grid" aria-label="Statistik Portal">
+    <div class="stat-card"><span class="val" id="stat-total">0</span><span class="lbl">Total Modul</span></div>
+    <div class="stat-card"><span class="val" id="stat-active">0</span><span class="lbl">Modul Aktif</span></div>
+    <div class="stat-card"><span class="val" id="stat-soon">0</span><span class="lbl">Segera Hadir</span></div>
+    <div class="stat-card"><span class="val" id="stat-chapters">0</span><span class="lbl">Cakupan Bab</span></div>
+  </section>
+
+  <section class="container controls-wrap" aria-label="Pencarian dan Filter">
+    <div class="controls-card">
+      <div class="search-row">
+        <div class="search-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="search" id="search-input" placeholder="Cari judul modul, topik, proyek, atau bab..." />
+        </div>
+        <select id="status-filter" class="status-select" aria-label="Filter status">
+          <option value="all">Semua Status</option>
+          <option value="Aktif">Aktif</option>
+          <option value="Segera Hadir">Segera Hadir</option>
+        </select>
+      </div>
+      <div class="chip-row" id="chapter-chips">
+        <button type="button" class="chip active" data-chap="all">Semua Bab</button>
+        <button type="button" class="chip" data-chap="Bab 1">Bab 1</button>
+        <button type="button" class="chip" data-chap="Bab 2">Bab 2</button>
+        <button type="button" class="chip" data-chap="Bab 3">Bab 3</button>
+        <button type="button" class="chip" data-chap="Bab 4">Bab 4</button>
+        <button type="button" class="chip" data-chap="Bab 5">Bab 5</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="modules-grid" id="modules-grid">
+      <div class="empty-state">Memuat daftar modul dari <code>modules.json</code>...</div>
+    </div>
+  </main>
+
+  <footer>
+    <strong>Portal Bahan Ajar Digital Informatika Kelas VIII • SMP Negeri 3 Bandung</strong><br />
+    Referensi: <em>Informatika untuk SMP/MTs Kelas VIII (Edisi Revisi 2024)</em> • Guru Mata Pelajaran Informatika
+  </footer>
+
+  <script>
+    (function () {
+      var allModules = [];
+      var activeChapter = "all";
+      var activeStatus = "all";
+      var searchTerm = "";
+
+      function escapeHtml(str) {
+        return String(str || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function updateStats(mods) {
+        var total = mods.length;
+        var active = mods.filter(function (m) { return m.status === "Aktif"; }).length;
+        var soon = total - active;
+        var chapSet = {};
+        mods.forEach(function (m) {
+          var ch = String(m.chapter || "").split("•")[0].trim();
+          if (ch) chapSet[ch] = true;
+        });
+        document.getElementById("stat-total").textContent = total;
+        document.getElementById("stat-active").textContent = active;
+        document.getElementById("stat-soon").textContent = soon;
+        document.getElementById("stat-chapters").textContent = Object.keys(chapSet).length;
+      }
+
+      function renderCards() {
+        var grid = document.getElementById("modules-grid");
+        var q = searchTerm.toLowerCase().trim();
+        var filtered = allModules.filter(function (m) {
+          var matchChap = activeChapter === "all" || String(m.chapter || "").indexOf(activeChapter) === 0;
+          var matchStatus = activeStatus === "all" || m.status === activeStatus;
+          var hay = (m.title + " " + m.chapter + " " + m.project + " " + m.desc + " " + (m.features || []).join(" ")).toLowerCase();
+          var matchSearch = !q || hay.indexOf(q) !== -1;
+          return matchChap && matchStatus && matchSearch;
+        });
+
+        if (!allModules.length) {
+          grid.innerHTML = '<div class="empty-state"><strong>Belum ada modul yang diunggah.</strong><br />Modul pembelajaran akan otomatis tampil di sini setelah ditambahkan ke <code>modules.json</code>.</div>';
+          return;
+        }
+        if (!filtered.length) {
+          grid.innerHTML = '<div class="empty-state">Tidak ada modul yang cocok dengan filter pencarianmu.</div>';
+          return;
+        }
+
+        grid.innerHTML = filtered.map(function (m) {
+          var isAktif = m.status === "Aktif";
+          var statusClass = isAktif ? "aktif" : "segera";
+          var features = (m.features || []).map(function (f) {
+            return '<span class="feat-tag">' + escapeHtml(f) + '</span>';
+          }).join("");
+
+          var htmlBtn = (isAktif && m.htmlUrl)
+            ? '<a class="btn btn-primary" href="' + escapeHtml(m.htmlUrl) + '">Buka HTML</a>'
+            : '<span class="btn disabled">Segera Hadir</span>';
+          var epubBtn = (isAktif && m.epubUrl)
+            ? '<a class="btn btn-outline" href="' + escapeHtml(m.epubUrl) + '" download>Unduh ePUB</a>'
+            : '<span class="btn disabled">ePUB 3</span>';
+
+          return '' +
+            '<article class="mod-card" data-color="' + escapeHtml(m.color || "orange") + '">' +
+              '<div class="mod-top">' +
+                '<span class="mod-chap">' + escapeHtml(m.chapter) + '</span>' +
+                '<span class="mod-status ' + statusClass + '">' + escapeHtml(m.status) + '</span>' +
+              '</div>' +
+              '<h2 class="mod-title">' + escapeHtml(m.title) + '</h2>' +
+              '<div class="mod-project">Target Proyek: ' + escapeHtml(m.project || "-") + '</div>' +
+              '<p class="mod-desc">' + escapeHtml(m.desc) + '</p>' +
+              '<div class="feat-row">' + features + '</div>' +
+              '<div class="btn-row">' + htmlBtn + epubBtn + '</div>' +
+            '</article>';
+        }).join("");
+      }
+
+      document.getElementById("search-input").addEventListener("input", function (e) {
+        searchTerm = e.target.value;
+        renderCards();
+      });
+
+      document.getElementById("status-filter").addEventListener("change", function (e) {
+        activeStatus = e.target.value;
+        renderCards();
+      });
+
+      document.getElementById("chapter-chips").addEventListener("click", function (e) {
+        var btn = e.target.closest(".chip");
+        if (!btn) return;
+        document.querySelectorAll("#chapter-chips .chip").forEach(function (c) { c.classList.remove("active"); });
+        btn.classList.add("active");
+        activeChapter = btn.getAttribute("data-chap");
+        renderCards();
+      });
+
+      fetch("./modules.json", { cache: "no-store" })
+        .then(function (r) {
+          if (!r.ok) throw new Error("Gagal memuat modules.json");
+          return r.json();
+        })
+        .then(function (data) {
+          allModules = Array.isArray(data) ? data : [];
+          updateStats(allModules);
+          renderCards();
+        })
+        .catch(function (err) {
+          document.getElementById("modules-grid").innerHTML =
+            '<div class="empty-state">Belum dapat memuat <code>modules.json</code> (' + escapeHtml(err.message) + '). Pastikan portal dijalankan lewat GitHub Pages atau web server lokal.</div>';
+        });
+    })();
+  </script>
+</body>
+</html>
