@@ -376,5 +376,23 @@
     ],
     "htmlUrl": "html/21. INF8_PjBL_Komunikasi_Data_pada_Ponsel.html",
     "epubUrl": "epub/21. INF8_PjBL_Komunikasi_Data_pada_Ponsel.epub"
+  },
+  {
+    "id": "inf8-bab5-sub-f",
+    "title": "Terhubung ke Internet dengan Aman",
+    "chapter": "Bab 5 • Subbab F",
+    "project": "Peta Risiko & Panduan Koneksi Internet Aman",
+    "desc": "Mempelajari keamanan koneksi internet: enkripsi HTTPS/TLS, ancaman Wi-Fi publik terbuka (Man-in-the-Middle) dan phishing, kata sandi kuat, autentikasi dua faktor (2FA), serta peran VPN dalam proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VIII Edisi Revisi 2024.",
+    "status": "Aktif",
+    "color": "orange",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/22. INF8_PjBL_Terhubung_ke_Internet_dengan_Aman.html",
+    "epubUrl": "epub/22. INF8_PjBL_Terhubung_ke_Internet_dengan_Aman.epub"
   }
 ]
