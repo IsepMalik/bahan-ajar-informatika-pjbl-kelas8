@@ -142,5 +142,23 @@
     ],
     "htmlUrl": "html/8. INF8_PjBL_Eksplorasi_Lanjutan_Scratch.html",
     "epubUrl": "epub/8. INF8_PjBL_Eksplorasi_Lanjutan_Scratch.epub"
+  },
+  {
+    "id": "inf8-bab3-sub-c",
+    "title": "Pengantar Blockly Games & Puzzle Maze",
+    "chapter": "Bab 3 • Subbab C",
+    "project": "Peta Labirin Kustom 6×6 & Kartu Solusi Blok + Padanan JavaScript",
+    "desc": "Mempelajari pengantar Blockly Games (Google) dan eksplorasi Puzzle & Maze (perulangan repeat until, percabangan sensor jalan, aturan dinding kiri, dan konversi ke JavaScript), simulasi interaktif, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VIII Edisi Revisi 2024.",
+    "status": "Aktif",
+    "color": "purple",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/9. INF8_PjBL_Blockly_Games_Puzzle_Maze.html",
+    "epubUrl": "epub/9. INF8_PjBL_Blockly_Games_Puzzle_Maze.epub"
   }
 ]
