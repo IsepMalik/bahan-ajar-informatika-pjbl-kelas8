@@ -394,5 +394,23 @@
     ],
     "htmlUrl": "html/22. INF8_PjBL_Terhubung_ke_Internet_dengan_Aman.html",
     "epubUrl": "epub/22. INF8_PjBL_Terhubung_ke_Internet_dengan_Aman.epub"
+  },
+  {
+    "id": "inf8-bab5-sub-g",
+    "title": "Perangkat Lunak Aplikasi dan Fitur Aplikasi",
+    "chapter": "Bab 5 • Subbab G",
+    "project": "Buku Saku Fitur Aplikasi & Alur Kerja Integrasi Dokumen",
+    "desc": "Mempelajari kategori perangkat lunak aplikasi (pengolah kata, spreadsheet, presentasi, grafis), ekstensi file standar, fitur penghemat waktu (Ctrl+Shift+V, Find & Replace, Format Painter, Mail Merge), integrasi antar-aplikasi, serta ekspor laporan PDF dalam proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VIII Edisi Revisi 2024.",
+    "status": "Aktif",
+    "color": "pink",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/23. INF8_PjBL_Perangkat_Lunak_Aplikasi_dan_Fitur_Aplikasi.html",
+    "epubUrl": "epub/23. INF8_PjBL_Perangkat_Lunak_Aplikasi_dan_Fitur_Aplikasi.epub"
   }
 ]
