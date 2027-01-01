@@ -250,5 +250,23 @@
     ],
     "htmlUrl": "html/14. INF8_PjBL_Media_Sosial.html",
     "epubUrl": "epub/14. INF8_PjBL_Media_Sosial.epub"
+  },
+  {
+    "id": "inf8-bab4-sub-c",
+    "title": "Etika Bermedia Digital",
+    "chapter": "Bab 4 • Subbab C",
+    "project": "Piagam Netiket Kelas & Kartu Panduan Sitasi Digital",
+    "desc": "Mempelajari netiket, 3 pilar etika bermedia digital (hak cipta/anti-plagiat, privasi & izin foto, komunikasi sopan), serta format sitasi sederhana dalam proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VIII Edisi Revisi 2024.",
+    "status": "Aktif",
+    "color": "purple",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/15. INF8_PjBL_Etika_Bermedia_Digital.html",
+    "epubUrl": "epub/15. INF8_PjBL_Etika_Bermedia_Digital.epub"
   }
 ]
