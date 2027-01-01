@@ -214,5 +214,23 @@
     ],
     "htmlUrl": "html/12. INF8_PjBL_Pengenalan_Robot_Ozobot.html",
     "epubUrl": "epub/12. INF8_PjBL_Pengenalan_Robot_Ozobot.epub"
+  },
+  {
+    "id": "inf8-bab4-sub-a",
+    "title": "Jejak Digital",
+    "chapter": "Bab 4 • Subbab A",
+    "project": "Poster Infografis & Lembar Audit Jejak Digital Pribadi (Saring Sebelum Sharing)",
+    "desc": "Mempelajari jejak digital aktif dan pasif, sifat permanen data di internet, analisis skor risiko kebocoran privasi, serta etika 3 pertanyaan kunci emas saring sebelum sharing dalam proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VIII Edisi Revisi 2024.",
+    "status": "Aktif",
+    "color": "emerald",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/13. INF8_PjBL_Jejak_Digital.html",
+    "epubUrl": "epub/13. INF8_PjBL_Jejak_Digital.epub"
   }
 ]
