@@ -70,5 +70,23 @@
     ],
     "htmlUrl": "html/4. INF8_PjBL_Fungsi.html",
     "epubUrl": "epub/4. INF8_PjBL_Fungsi.epub"
+  },
+  {
+    "id": "inf8-bab2-sub-b",
+    "title": "Himpunan dan Sistem Bilangan",
+    "chapter": "Bab 2 • Subbab B",
+    "project": "Kartu Dekoder Bilangan & Diagram Venn Data Kelas (1 Halaman)",
+    "desc": "Mempelajari operasi himpunan (Union, Intersection, Diagram Venn) serta empat sistem bilangan komputer (Biner, Oktal, Desimal, Heksadesimal) beserta konversinya, simulasi logika biner, dan proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VIII Edisi Revisi 2024.",
+    "status": "Aktif",
+    "color": "pink",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/5. INF8_PjBL_Himpunan_dan_Sistem_Bilangan.html",
+    "epubUrl": "epub/5. INF8_PjBL_Himpunan_dan_Sistem_Bilangan.epub"
   }
 ]
